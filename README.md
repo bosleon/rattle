@@ -1,5 +1,10 @@
 # Rattle
 
+https://title18game.com/
+
+https://store.steampowered.com/app/5681530/Title_18/
+
+
 Research preview. Not maintained and not accepting contributions.
 
 > [!WARNING]
